@@ -1,0 +1,479 @@
+[
+    {
+        "id": 1,
+        "type": "phishing",
+        "location": "Bangalore",
+        "description": "Fake UPI requests increasing",
+        "severity": "high"
+    },
+    {
+        "id": 2,
+        "type": "theft",
+        "location": "Whitefield",
+        "description": "Bike theft reported",
+        "severity": "medium"
+    },
+    {
+        "description": "i keep getting otp requests",
+        "location": "bangalore",
+        "result": {
+            "category": "phishing",
+            "summary": "i keep getting otp requests",
+            "actions": [
+                "Stay alert",
+                "Verify sources"
+            ],
+            "location": "bangalore"
+        }
+    },
+    {
+        "description": "getting multiple otp requests",
+        "location": "bangalore",
+        "result": {
+            "category": "phishing",
+            "summary": "getting multiple otp requests",
+            "actions": [
+                "Stay alert",
+                "Verify sources"
+            ],
+            "location": "bangalore"
+        }
+    },
+    {
+        "description": "everyone is shouting",
+        "location": "bangalore",
+        "result": {
+            "category": "general",
+            "summary": "everyone is shouting",
+            "actions": [
+                "Stay alert",
+                "Verify sources"
+            ],
+            "location": "bangalore"
+        }
+    },
+    {
+        "description": "I keep hearing about everyone getting multiple fake upi requests in a day. Is this a new scam i should be worried about?",
+        "location": "bangalore",
+        "result": {
+            "category": "general",
+            "summary": "i keep hearing about everyone getting multiple fak",
+            "actions": [
+                "Stay alert",
+                "Verify sources"
+            ],
+            "location": "bangalore"
+        }
+    },
+    {
+        "description": "opt",
+        "location": "bangalore",
+        "result": {
+            "category": "general",
+            "summary": "opt",
+            "actions": [
+                "Stay alert",
+                "Verify sources"
+            ],
+            "location": "bangalore"
+        }
+    },
+    {
+        "description": "otp",
+        "location": "bangalore",
+        "result": {
+            "category": "phishing",
+            "summary": "otp",
+            "actions": [
+                "Stay alert",
+                "Verify sources"
+            ],
+            "location": "bangalore"
+        }
+    },
+    {
+        "description": "keep hearing about multiple fake UPI requests\u2026 is this a scam?",
+        "location": "bangalore",
+        "result": {
+            "category": "general",
+            "summary": "keep hearing about multiple fake upi requests\u2026 is ",
+            "actions": [
+                "Stay alert",
+                "Verify sources"
+            ],
+            "location": "bangalore"
+        }
+    },
+    {
+        "description": "keep hearing about multiple fake UPI fraud requests\u2026 is this a scam?keep hearing about multiple fake UPI fraud requests\u2026 is this a scam?",
+        "location": "chennai",
+        "result": {
+            "category": "general",
+            "summary": "keep hearing about multiple fake upi fraud request",
+            "actions": [
+                "Stay alert",
+                "Verify sources"
+            ],
+            "location": "chennai"
+        }
+    },
+    {
+        "description": "otp scam",
+        "location": "bangalore",
+        "result": {
+            "category": "phishing",
+            "summary": "otp scam",
+            "actions": [
+                "Stay alert",
+                "Verify sources"
+            ],
+            "location": "bangalore"
+        }
+    },
+    {
+        "description": "fake upi requests are being sent everywhere",
+        "location": "bangalore",
+        "result": {
+            "category": "general",
+            "summary": "fake upi requests are being sent everywhere",
+            "actions": [
+                "Stay alert",
+                "Verify sources"
+            ],
+            "location": "bangalore"
+        }
+    },
+    {
+        "description": "fake upi requests ",
+        "location": "bangalore",
+        "result": {
+            "category": "general",
+            "summary": "fake upi requests ",
+            "actions": [
+                "Stay alert",
+                "Verify sources"
+            ],
+            "location": "bangalore"
+        }
+    },
+    {
+        "description": "people stealing bikes everywhere",
+        "location": "bangalore",
+        "result": {
+            "category": "general",
+            "summary": "people stealing bikes everywhere",
+            "actions": [
+                "Stay alert",
+                "Verify sources"
+            ],
+            "location": "bangalore"
+        }
+    },
+    {
+        "description": "keep getting multiple otp alerts. what should I do?",
+        "location": "bangalore",
+        "result": {
+            "category": "phishing",
+            "summary": "keep getting multiple otp alerts. what should i do",
+            "actions": [
+                "Stay alert",
+                "Verify sources"
+            ],
+            "location": "bangalore"
+        }
+    },
+    {
+        "description": "keep getting multiple otp alerts. what should I do? is this any attack. what is the problem here",
+        "location": "bangalore",
+        "result": {
+            "category": "phishing",
+            "summary": "keep getting multiple otp alerts. what should i do",
+            "actions": [
+                "Stay alert",
+                "Verify sources"
+            ],
+            "location": "bangalore"
+        }
+    },
+    {
+        "description": "bikes are being stolen in neighbouring apartments. is it a serious problem or not",
+        "location": "bangalore",
+        "result": {
+            "category": "general",
+            "summary": "bikes are being stolen in neighbouring apartments.",
+            "actions": [
+                "Stay alert",
+                "Verify sources"
+            ],
+            "location": "bangalore"
+        }
+    },
+    {
+        "description": "multiple bikes are being stolen",
+        "location": "bangalore",
+        "result": {
+            "signal": "valid",
+            "category": "theft",
+            "summary": "There are reports of theft incidents in your area.",
+            "actions": [
+                "Secure your belongings with proper locks",
+                "Avoid leaving valuables unattended",
+                "Report suspicious activity to authorities"
+            ],
+            "confidence": 0.9,
+            "location": "bangalore"
+        }
+    },
+    {
+        "description": "fake UPI requests",
+        "location": "bangalore",
+        "result": {
+            "signal": "valid",
+            "category": "phishing",
+            "summary": "There are reports of possible financial scams targeting users.",
+            "actions": [
+                "Do not share OTP or approve unknown payment requests",
+                "Verify the sender before taking action",
+                "Enable alerts on your bank account"
+            ],
+            "confidence": 0.9,
+            "location": "bangalore"
+        }
+    },
+    {
+        "description": "street lights not working",
+        "location": "bangalore",
+        "result": {
+            "signal": "valid",
+            "category": "general",
+            "summary": "A general safety concern has been reported.",
+            "actions": [
+                "Stay aware of your surroundings",
+                "Verify information before acting",
+                "Follow basic safety precautions"
+            ],
+            "confidence": 0.5,
+            "location": "bangalore"
+        }
+    },
+    {
+        "description": "I have been hearing about bikes being stolen everywhere. what should i do",
+        "location": "bangalore",
+        "result": {
+            "signal": "valid",
+            "category": "theft",
+            "summary": "There are reports of theft incidents in your area.",
+            "actions": [
+                "Secure your belongings with proper locks",
+                "Avoid leaving valuables unattended",
+                "Report suspicious activity to authorities"
+            ],
+            "confidence": 0.7,
+            "location": "bangalore"
+        }
+    },
+    {
+        "description": "I am so frustrated with everything happening",
+        "location": "bangalore",
+        "result": {
+            "signal": "valid",
+            "category": "general",
+            "summary": "A safety-related concern has been reported in your area.",
+            "actions": [
+                "Stay aware of your surroundings",
+                "Verify information before acting",
+                "Report unusual activity if necessary"
+            ],
+            "confidence": 0.5,
+            "location": "bangalore"
+        }
+    },
+    {
+        "description": "I am so sad and angry with everything happening around me",
+        "location": "bangalore",
+        "result": {
+            "signal": "noise",
+            "category": "general",
+            "summary": "Irrelevant or low-signal report",
+            "actions": [],
+            "confidence": 0.3,
+            "location": "bangalore"
+        }
+    },
+    {
+        "description": "I am not at all happy with my neighbours plants",
+        "location": "bangalore",
+        "result": {
+            "signal": "valid",
+            "category": "general",
+            "summary": "A safety-related concern has been reported in your area.",
+            "actions": [
+                "Stay aware of your surroundings",
+                "Verify information before acting",
+                "Report unusual activity if necessary"
+            ],
+            "confidence": 0.5,
+            "location": "bangalore"
+        }
+    },
+    {
+        "description": "I am so frustrated with everything happening around me",
+        "location": "bangalore",
+        "result": {
+            "signal": "noise",
+            "category": "general",
+            "summary": "This doesn\u2019t seem to describe a specific safety issue.  Try adding more details if needed.",
+            "actions": [],
+            "confidence": 0.3,
+            "location": "bangalore"
+        }
+    },
+    {
+        "description": "I keep getting multiple fake otp requests. I am worried",
+        "location": "Bangalore",
+        "result": {
+            "signal": "valid",
+            "category": "phishing",
+            "summary": "There are reports of possible financial scams targeting users.",
+            "actions": [
+                "Do not share OTP or approve unknown payment requests",
+                "Verify the sender before taking action",
+                "Enable transaction alerts on your bank account"
+            ],
+            "confidence": 0.9,
+            "location": "Bangalore"
+        }
+    },
+    {
+        "description": "I am very frustrated with my life. ",
+        "location": "Bangalore",
+        "result": {
+            "signal": "noise",
+            "category": "general",
+            "summary": "This doesn\u2019t seem to describe a specific safety issue.  Try adding more details if needed.",
+            "actions": [],
+            "confidence": 0.3,
+            "location": "Bangalore"
+        }
+    },
+    {
+        "description": "I keep hearing about bikes being stolen. is it true. what should i do",
+        "location": "chennai",
+        "result": {
+            "signal": "valid",
+            "category": "theft",
+            "summary": "There are reports of theft incidents in your area.",
+            "actions": [
+                "Secure your belongings with proper locks",
+                "Avoid leaving valuables unattended",
+                "Report suspicious activity to authorities"
+            ],
+            "confidence": 0.9,
+            "location": "chennai"
+        }
+    },
+    {
+        "description": "I am getting news about multiple fake otp requests. what should i do",
+        "location": "bangalore",
+        "result": {
+            "signal": "valid",
+            "category": "phishing",
+            "summary": "There are reports of possible financial scams targeting users.",
+            "actions": [
+                "Do not share OTP or approve unknown payment requests",
+                "Verify the sender before taking action",
+                "Enable transaction alerts on your bank account"
+            ],
+            "confidence": 0.9,
+            "location": "bangalore"
+        }
+    },
+    {
+        "description": "multiple bikes are being stolen. is this true",
+        "location": "chennai",
+        "result": {
+            "signal": "valid",
+            "category": "theft",
+            "summary": "There are reports of theft incidents in your area.",
+            "actions": [
+                "Secure your belongings with proper locks",
+                "Avoid leaving valuables unattended",
+                "Report suspicious activity to authorities"
+            ],
+            "confidence": 0.9,
+            "location": "chennai"
+        }
+    },
+    {
+        "description": "I am very frustrated with how everything is in my life",
+        "location": "bangalore",
+        "result": {
+            "signal": "noise",
+            "category": "general",
+            "summary": "This doesn\u2019t seem to describe a specific safety issue.  Try adding more details if needed.",
+            "actions": [],
+            "confidence": 0.3,
+            "location": "bangalore"
+        }
+    },
+    {
+        "description": "I heard about some fake otp scam requests being made. what should i do",
+        "location": "bangalore",
+        "result": {
+            "signal": "valid",
+            "category": "phishing",
+            "summary": "There are reports of possible financial scams targeting users.",
+            "actions": [
+                "Do not share OTP or approve unknown payment requests",
+                "Verify the sender before taking action",
+                "Enable transaction alerts on your bank account"
+            ],
+            "confidence": 0.9,
+            "location": "bangalore"
+        }
+    },
+    {
+        "description": "what should i do now that i hear about bikes being stolen frequently",
+        "location": "chennai",
+        "result": {
+            "signal": "valid",
+            "category": "theft",
+            "summary": "There are reports of theft incidents in your area.",
+            "actions": [
+                "Secure your belongings with proper locks",
+                "Avoid leaving valuables unattended",
+                "Report suspicious activity to authorities"
+            ],
+            "confidence": 0.9,
+            "location": "chennai"
+        }
+    },
+    {
+        "description": "I am really really frustrated with everything around me",
+        "location": "bangalore",
+        "result": {
+            "signal": "noise",
+            "category": "general",
+            "summary": "This doesn\u2019t seem to describe a specific safety issue.  Try adding more details if needed.",
+            "actions": [],
+            "confidence": 0.3,
+            "location": "bangalore"
+        }
+    },
+    {
+        "description": "fake otp requests being made in my city",
+        "location": "bangalore",
+        "result": {
+            "signal": "valid",
+            "category": "phishing",
+            "summary": "There are reports of possible financial scams targeting users.",
+            "actions": [
+                "Do not share OTP or approve unknown payment requests",
+                "Verify the sender before taking action",
+                "Enable transaction alerts on your bank account"
+            ],
+            "confidence": 0.9,
+            "location": "bangalore"
+        }
+    }
+]
